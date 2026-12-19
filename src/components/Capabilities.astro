@@ -1,0 +1,42 @@
+---
+import { Bot, TrendingUp, Cloud, Award } from "lucide-astro";
+
+const capabilities = [
+  {
+    icon: Bot,
+    title: "Next-Generation AI",
+    text: "Generative AI, intelligent agents and machine learning that reshape how your organization operates.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Predictive Analytics",
+    text: "Forecast demand, risk and behavior before they happen — and act with confidence.",
+  },
+  {
+    icon: Cloud,
+    title: "Cloud Data Platforms",
+    text: "Scalable, secure and cost-optimized cloud data estates built for the AI era.",
+  },
+  {
+    icon: Award,
+    title: "Data Governance",
+    text: "Trusted, quality-assured and compliant data foundations your business can rely on.",
+  },
+];
+---
+
+<section class="capabilities section">
+          <div class="cap-grid">
+            {capabilities.map((cap) => (
+              <div class="cap-card reveal">
+                <div class="cap-icon">
+                  <cap.icon size={22} strokeWidth={1.7} />
+                </div>
+                <h3>{cap.title}</h3>
+                <p>{cap.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        

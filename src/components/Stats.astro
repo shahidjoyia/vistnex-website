@@ -1,0 +1,26 @@
+---
+// Edit these figures to your real numbers
+const stats = [
+  { value: 40, suffix: "+", label: "Enterprise engagements delivered" },
+  { value: 15, suffix: "+", label: "Years of combined expertise" },
+  { value: 8, suffix: "", label: "Industry verticals served" },
+  { value: 98, suffix: "%", label: "Client satisfaction rate" },
+];
+---
+
+<section class="stats-band section" id="stats">
+          <div class="stats-grid">
+            {stats.map((stat) => (
+              <div class="stat-item reveal">
+                <span class="stat-value">
+                  <span
+                    class="counter"
+                    data-target={stat.value}
+                  >0</span>{stat.suffix}
+                </span>
+                <span class="stat-label">{stat.label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+        

@@ -1,0 +1,60 @@
+---
+import { Compass, Target, Cpu, Rocket } from "lucide-astro";
+
+const process = [
+  {
+    icon: Compass,
+    step: "Phase 01",
+    title: "Discover",
+    text: "We immerse ourselves in your business, audit your data landscape and identify the highest-value opportunities.",
+  },
+  {
+    icon: Target,
+    step: "Phase 02",
+    title: "Design",
+    text: "We architect a tailored roadmap — technology, data models and business cases aligned to measurable outcomes.",
+  },
+  {
+    icon: Cpu,
+    step: "Phase 03",
+    title: "Build & Deploy",
+    text: "We engineer, test and deliver production-grade AI, analytics and BI solutions inside your environment.",
+  },
+  {
+    icon: Rocket,
+    step: "Phase 04",
+    title: "Scale & Optimize",
+    text: "We train your teams, monitor performance and continuously evolve solutions as your business grows.",
+  },
+];
+---
+
+<section class="process section" id="process">
+          <div class="section-heading centered">
+            <div class="eyebrow">
+              <span class="status-dot"></span> HOW WE WORK
+            </div>
+            <h2>
+              From vision to <span>value, faster.</span>
+            </h2>
+            <p>
+              A proven delivery framework that turns ambitious ideas into
+              production-grade intelligent solutions.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            {process.map((phase) => (
+              <div class="process-card reveal">
+                <div class="process-icon">
+                  <phase.icon size={24} strokeWidth={1.7} />
+                </div>
+                <span class="process-step">{phase.step}</span>
+                <h3>{phase.title}</h3>
+                <p>{phase.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        

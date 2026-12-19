@@ -1,0 +1,77 @@
+---
+import { Eye, Layers, Users, Zap, LineChart } from "lucide-astro";
+
+const whyUs = [
+  {
+    icon: Eye,
+    title: "Outcome-first thinking",
+    text: "Every engagement starts with the business result — not the technology. We measure success in your KPIs.",
+  },
+  {
+    icon: Layers,
+    title: "Full-stack intelligence",
+    text: "From data foundations to AI models to executive dashboards — one partner across the entire intelligence stack.",
+  },
+  {
+    icon: Users,
+    title: "Senior specialists",
+    text: "You work directly with experienced architects and data scientists, never hand-offs to junior teams.",
+  },
+  {
+    icon: Zap,
+    title: "Speed with governance",
+    text: "Agile delivery backed by enterprise-grade security, data governance and regulatory awareness.",
+  },
+];
+---
+
+<section class="why section" id="why">
+          <div class="why-layout">
+            <div class="why-visual reveal">
+              <img
+                src="/images/vistnex-analytics.jpg"
+                alt="Holographic analytics visualization"
+                loading="lazy"
+              />
+              <div class="why-visual-overlay"></div>
+              <div class="why-visual-badge">
+                <LineChart size={20} />
+                <span>
+                  <strong>Data → Decisions</strong>
+                  <small>The Vistnex intelligence loop</small>
+                </span>
+              </div>
+            </div>
+
+            <div class="why-content">
+              <div class="section-heading">
+                <div class="eyebrow">
+                  <span class="status-dot"></span> WHY VISTNEX
+                </div>
+                <h2>
+                  Built for the <span>next decade.</span>
+                </h2>
+                <p>
+                  We are not a vendor — we are the intelligence partner behind
+                  your most important decisions.
+                </p>
+              </div>
+
+              <div class="why-grid">
+                {whyUs.map((item) => (
+                  <div class="why-card reveal">
+                    <div class="why-icon">
+                      <item.icon size={20} strokeWidth={1.7} />
+                    </div>
+                    <div>
+                      <h3>{item.title}</h3>
+                      <p>{item.text}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        

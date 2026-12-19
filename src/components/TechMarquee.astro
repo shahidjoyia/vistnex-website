@@ -1,0 +1,31 @@
+---
+// Technologies shown in the scrolling chip band
+const techStack = [
+  "Python",
+  "Machine Learning",
+  "Generative AI",
+  "Power BI",
+  "Azure",
+  "Snowflake",
+  "Databricks",
+  "OFSAA",
+  "SQL & Data Warehousing",
+  "Cloud & DevOps",
+];
+---
+
+<section class="tech-band" aria-label="Technologies we work with">
+          <div class="tech-marquee">
+            <div class="tech-track">
+              {[0, 1].map(() => (
+                <div class="tech-group">
+                  {techStack.map((tech) => (
+                    <span class="tech-chip">{tech}</span>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        

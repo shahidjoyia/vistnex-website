@@ -1,0 +1,66 @@
+---
+import {
+  Landmark,
+  Building2,
+  ShieldCheck,
+  Globe,
+  ArrowUpRight,
+} from "lucide-astro";
+
+const industries = [
+  {
+    icon: Landmark,
+    title: "Banking & Financial Services",
+    text: "Intelligent solutions for financial institutions.",
+  },
+  {
+    icon: Building2,
+    title: "Enterprise & Corporate",
+    text: "Data-driven transformation for businesses.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Government & Public Sector",
+    text: "Technology that supports better services.",
+  },
+  {
+    icon: Globe,
+    title: "Retail & Other Industries",
+    text: "Smarter customer and operational experiences.",
+  },
+];
+---
+
+<section class="industries section" id="industries">
+          <div class="industry-heading">
+            <div>
+              <div class="eyebrow">
+                <span class="status-dot"></span> WHERE WE WORK
+              </div>
+              <h2>
+                Solutions across <span>industries.</span>
+              </h2>
+            </div>
+            <p>
+              We bring business understanding and technology together to address
+              the unique challenges of different sectors.
+            </p>
+          </div>
+
+          <div class="industry-grid">
+            {industries.map((industry) => (
+              <div class="industry-card reveal">
+                <div class="industry-icon">
+                  <industry.icon size={25} strokeWidth={1.7} />
+                </div>
+                <h3>{industry.title}</h3>
+                <p>{industry.text}</p>
+                <span class="industry-arrow">
+                  <ArrowUpRight size={18} />
+                </span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        

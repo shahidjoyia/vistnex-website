@@ -1,0 +1,106 @@
+---
+import {
+  BrainCircuit,
+  BarChart3,
+  Database,
+  Landmark,
+  Network,
+  Workflow,
+  ArrowUpRight,
+} from "lucide-astro";
+
+const services = [
+  {
+    icon: BrainCircuit,
+    number: "01",
+    title: "Artificial Intelligence",
+    description:
+      "Intelligent AI solutions that automate processes, improve decisions and unlock new business opportunities.",
+    tags: ["AI Strategy", "Machine Learning", "Generative AI"],
+  },
+  {
+    icon: BarChart3,
+    number: "02",
+    title: "Data Science & Analytics",
+    description:
+      "Turn complex business data into predictive insights and measurable strategic advantages.",
+    tags: ["Predictive Analytics", "Data Science"],
+  },
+  {
+    icon: Database,
+    number: "03",
+    title: "Business Intelligence",
+    description:
+      "Enterprise dashboards, reporting and analytics platforms that bring clarity to business performance.",
+    tags: ["BI Dashboards", "Enterprise Reporting"],
+  },
+  {
+    icon: Landmark,
+    number: "04",
+    title: "Banking Technology",
+    description:
+      "Specialized technology and data solutions for modern banking and financial institutions.",
+    tags: ["OFSAA", "Financial Analytics"],
+  },
+  {
+    icon: Network,
+    number: "05",
+    title: "Data Management",
+    description:
+      "Build trusted, governed and scalable data foundations for your enterprise.",
+    tags: ["Data Governance", "Data Integration"],
+  },
+  {
+    icon: Workflow,
+    number: "06",
+    title: "Digital Transformation",
+    description:
+      "Modernize business operations through technology, intelligent automation and innovation.",
+    tags: ["Automation", "Modernization"],
+  },
+];
+---
+
+<section class="services section" id="services">
+          <div class="section-heading centered">
+            <div class="eyebrow">
+              <span class="status-dot"></span> WHAT WE DO
+            </div>
+            <h2>
+              Intelligence for a <span>changing world.</span>
+            </h2>
+            <p>
+              Specialized capabilities to help your business move forward with
+              confidence.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            {services.map((service) => (
+              <article class="service-card reveal tilt-card">
+                <div class="service-card-top">
+                  <div class="service-icon">
+                    <service.icon size={25} strokeWidth={1.7} />
+                  </div>
+                  <span class="service-number">{service.number}</span>
+                </div>
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+                <div class="service-tags">
+                  {service.tags.map((tag) => (
+                    <span>{tag}</span>
+                  ))}
+                </div>
+                <a
+                  href="#contact"
+                  class="card-link"
+                  aria-label={`Discuss ${service.title}`}
+                >
+                  <ArrowUpRight size={19} />
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        

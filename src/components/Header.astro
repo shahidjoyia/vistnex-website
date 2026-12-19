@@ -1,0 +1,37 @@
+---
+import { ArrowUpRight, Menu, X } from "lucide-astro";
+---
+
+<header class="header" id="siteHeader">
+        <a href="#home" class="brand" aria-label="Vistnex home">
+          <span class="brand-symbol">V</span>
+          <span class="brand-name">
+            VISTNEX<span>.</span>
+          </span>
+        </a>
+
+        <nav class="nav" id="mainNav">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#why">Why Vistnex</a>
+          <a href="#industries">Industries</a>
+        </nav>
+
+        <div class="header-right">
+          <a href="#contact" class="nav-cta">
+            Let's Talk <ArrowUpRight size={16} />
+          </a>
+          <button
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Toggle navigation menu"
+          >
+            <Menu size={20} class="icon-open" />
+            <X size={20} class="icon-close" />
+          </button>
+        </div>
+      </header>
+
+      

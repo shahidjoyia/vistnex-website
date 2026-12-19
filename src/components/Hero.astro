@@ -1,0 +1,217 @@
+---
+import {
+  BrainCircuit,
+  BarChart3,
+  Sparkles,
+  ArrowUpRight,
+  ChevronRight,
+} from "lucide-astro";
+---
+
+<section class="hero" id="home">
+          <!-- VISTNEX AI PARTICLE NETWORK -->
+          <canvas id="aiParticleNetwork" aria-hidden="true"></canvas>
+          <div class="hero-grid"></div>
+          <div class="hero-photo" aria-hidden="true"></div>
+
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="status-dot"></span>
+              NEXT GENERATION VISION & TECHNOLOGY
+            </div>
+
+            <h1>
+              See Beyond Today.
+              <br />
+              Build <span>What's Next.</span>
+            </h1>
+
+            <p class="hero-description">
+              Transforming data into intelligence and ideas into impact. We help
+              organizations embrace AI, advanced analytics and next-generation
+              technology.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#services" class="button-primary">
+                Explore Our Services <ArrowUpRight size={18} />
+              </a>
+              <a href="#about" class="button-secondary">
+                Discover Vistnex <ChevronRight size={17} />
+              </a>
+            </div>
+
+            <div class="hero-proof">
+              <div class="proof-icon">
+                <Sparkles size={18} />
+              </div>
+              <div>
+                <strong>Intelligence meets innovation</strong>
+                <span>Technology designed around business outcomes</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- DIGITAL GLOBE -->
+          <div
+            class="globe-area"
+            aria-label="Animated digital globe illustration"
+          >
+            <div class="globe-label label-top">
+              <span class="label-dot"></span> CONNECTED INTELLIGENCE
+            </div>
+
+            <div class="globe-orbit orbit-one"></div>
+            <div class="globe-orbit orbit-two"></div>
+            <div class="globe-orbit orbit-three"></div>
+
+            <div class="globe">
+              <svg
+                viewBox="0 0 500 500"
+                class="globe-svg"
+                role="img"
+                aria-label="Digital globe with connected data points"
+              >
+                <defs>
+                  <radialGradient id="planetFill" cx="35%" cy="30%" r="75%">
+                    <stop offset="0%" stop-color="#1b668d" stop-opacity=".65" />
+                    <stop offset="65%" stop-color="#0c2d4c" stop-opacity=".9" />
+                    <stop offset="100%" stop-color="#06182b" />
+                  </radialGradient>
+                  <linearGradient
+                    id="globeLine"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#36e5f5" />
+                    <stop offset="100%" stop-color="#2875ff" />
+                  </linearGradient>
+                  <filter id="glow">
+                    <feGaussianBlur stdDeviation="4" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
+                  <clipPath id="planetClip">
+                    <circle cx="250" cy="250" r="190" />
+                  </clipPath>
+                </defs>
+
+                <circle
+                  cx="250"
+                  cy="250"
+                  r="198"
+                  fill="#0a2841"
+                  opacity=".35"
+                />
+                <circle
+                  cx="250"
+                  cy="250"
+                  r="190"
+                  fill="url(#planetFill)"
+                  stroke="#2ad8ed"
+                  stroke-opacity=".65"
+                  stroke-width="1.5"
+                />
+
+                <g
+                  clip-path="url(#planetClip)"
+                  fill="none"
+                  stroke="url(#globeLine)"
+                  stroke-width="1.1"
+                  opacity=".65"
+                >
+                  <ellipse cx="250" cy="250" rx="65" ry="190" />
+                  <ellipse cx="250" cy="250" rx="125" ry="190" />
+                  <ellipse cx="250" cy="250" rx="180" ry="190" />
+                  <ellipse cx="250" cy="250" rx="190" ry="60" />
+                  <ellipse cx="250" cy="250" rx="190" ry="120" />
+                  <path d="M60 250 H440 M80 180 Q250 220 420 180 M80 320 Q250 280 420 320" />
+                  <path d="M130 95 Q250 170 370 95 M130 405 Q250 330 370 405" />
+                </g>
+
+                <g
+                  clip-path="url(#planetClip)"
+                  stroke="#40eaff"
+                  stroke-width="1.3"
+                  opacity=".65"
+                >
+                  <path
+                    d="M115 175 L190 130 L250 185 L325 135 L385 205 L330 270 L390 340 L290 370 L225 315 L140 350 L115 260 Z"
+                    fill="none"
+                  />
+                  <path
+                    d="M190 130 L190 240 L250 185 L290 370 M115 260 L225 315 L330 270 L385 205 M250 185 L330 270"
+                    fill="none"
+                  />
+                </g>
+
+                <g filter="url(#glow)" fill="#68f4ff">
+                  <circle cx="115" cy="175" r="4" />
+                  <circle cx="190" cy="130" r="5" />
+                  <circle cx="250" cy="185" r="5" />
+                  <circle cx="325" cy="135" r="4" />
+                  <circle cx="385" cy="205" r="5" />
+                  <circle cx="330" cy="270" r="4" />
+                  <circle cx="390" cy="340" r="4" />
+                  <circle cx="290" cy="370" r="5" />
+                  <circle cx="225" cy="315" r="4" />
+                  <circle cx="140" cy="350" r="4" />
+                  <circle cx="115" cy="260" r="4" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="floating-data data-one">
+              <span class="data-icon">
+                <BrainCircuit size={19} />
+              </span>
+              <span>
+                <strong>AI & Intelligence</strong>
+                <small>Smarter decisions</small>
+              </span>
+            </div>
+
+            <div class="floating-data data-two">
+              <span class="data-icon">
+                <BarChart3 size={19} />
+              </span>
+              <span>
+                <strong>Data Analytics</strong>
+                <small>Insights that matter</small>
+              </span>
+            </div>
+
+            <div class="globe-label label-bottom">
+              <span class="pulse-dot"></span> POWERING THE FUTURE
+            </div>
+          </div>
+
+          <div class="hero-marquee">
+            <div class="marquee-track">
+              <div class="marquee-group">
+                <span>ARTIFICIAL INTELLIGENCE</span><i></i>
+                <span>DATA SCIENCE</span><i></i>
+                <span>BUSINESS INTELLIGENCE</span><i></i>
+                <span>CLOUD PLATFORMS</span><i></i>
+                <span>GENERATIVE AI</span><i></i>
+                <span>DATA GOVERNANCE</span><i></i>
+                <span>INNOVATION</span><i></i>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>ARTIFICIAL INTELLIGENCE</span><i></i>
+                <span>DATA SCIENCE</span><i></i>
+                <span>BUSINESS INTELLIGENCE</span><i></i>
+                <span>CLOUD PLATFORMS</span><i></i>
+                <span>GENERATIVE AI</span><i></i>
+                <span>DATA GOVERNANCE</span><i></i>
+                <span>INNOVATION</span><i></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
