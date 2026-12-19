@@ -1914,3 +1914,21 @@
       display: none;
     }
   }
+
+  /* HEADER LOGO IMAGE */
+  .brand-logo {
+    display: block;
+    height: 54px;
+    width: auto;
+    transition: filter 0.25s;
+  }
+
+  .brand:hover .brand-logo {
+    filter: drop-shadow(0 0 10px rgba(66, 228, 242, 0.35));
+  }
+
+  @media (max-width: 600px) {
+    .brand-logo {
+      height: 42px;
+    }
+  }
