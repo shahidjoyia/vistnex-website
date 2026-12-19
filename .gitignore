@@ -1,0 +1,25 @@
+
+# Ignore everything by default
+*
+
+# Allow required folders
+!src/
+!public/
+
+# Allow all files inside required folders
+!src/**
+!public/**
+
+# Allow required project files
+!.gitignore
+!package.json
+!package-lock.json
+!astro.config.mjs
+!tsconfig.json
+
+# Always ignore generated and private files
+node_modules/
+dist/
+.astro/
+.env
+.env.*

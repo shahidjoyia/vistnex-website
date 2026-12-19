@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.15.9",
+    "lucide": "^1.94.0",
+    "lucide-astro": "^0.556.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
